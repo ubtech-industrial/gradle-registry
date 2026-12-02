@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ubtrobot.industrial",
+    "module": "cruzry1",
+    "version": "0.1.0-alpha.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.ubtrobot.rosa",
+          "module": "rosa",
+          "version": {
+            "requires": "0.1.0-alpha.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cruzry1-0.1.0-alpha.1.jar",
+          "url": "cruzry1-0.1.0-alpha.1.jar",
+          "size": 8825,
+          "sha512": "3c726462a445d619a653c93bbce9cc0d448635fddd851afe4e41476c40c50dd39ce156a94b309e643c1c8e3206db79d868f135953240e22ed6b6047d7064298f",
+          "sha256": "a5bdc31af3caf7293ac19f9f4732e07112a41b2c6af692562a78a0510d190137",
+          "sha1": "2d15f4e053a88a043c33ba896a62e0fd65a1fdb1",
+          "md5": "e72cae191218b365e2002ceefd4bcbca"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.ubtrobot.rosa",
+          "module": "rosa",
+          "version": {
+            "requires": "0.1.0-alpha.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cruzry1-0.1.0-alpha.1.jar",
+          "url": "cruzry1-0.1.0-alpha.1.jar",
+          "size": 8825,
+          "sha512": "3c726462a445d619a653c93bbce9cc0d448635fddd851afe4e41476c40c50dd39ce156a94b309e643c1c8e3206db79d868f135953240e22ed6b6047d7064298f",
+          "sha256": "a5bdc31af3caf7293ac19f9f4732e07112a41b2c6af692562a78a0510d190137",
+          "sha1": "2d15f4e053a88a043c33ba896a62e0fd65a1fdb1",
+          "md5": "e72cae191218b365e2002ceefd4bcbca"
+        }
+      ]
+    }
+  ]
+}
