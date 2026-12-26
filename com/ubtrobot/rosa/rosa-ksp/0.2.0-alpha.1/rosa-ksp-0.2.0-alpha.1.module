@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ubtrobot.rosa",
+    "module": "rosa-ksp",
+    "version": "0.2.0-alpha.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rosa-ksp-0.2.0-alpha.1.jar",
+          "url": "rosa-ksp-0.2.0-alpha.1.jar",
+          "size": 81478,
+          "sha512": "2ca9f8409ab07d6daebbe85bd69344a0d8d4699896c68c634f0a7a6f05c53a83d46739610ac9b54d6494c90f1de53bf453e91791177c87ad240d31c49e2a02da",
+          "sha256": "ae48ac31bcedda06a6ccc2104803ccedf2c04517b10776c5d4ecc17480b6ca36",
+          "sha1": "96358b6b64467860a6842033d7d0653b4165fbb7",
+          "md5": "0f1b2096cf22676b976e781039518917"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rosa-ksp-0.2.0-alpha.1.jar",
+          "url": "rosa-ksp-0.2.0-alpha.1.jar",
+          "size": 81478,
+          "sha512": "2ca9f8409ab07d6daebbe85bd69344a0d8d4699896c68c634f0a7a6f05c53a83d46739610ac9b54d6494c90f1de53bf453e91791177c87ad240d31c49e2a02da",
+          "sha256": "ae48ac31bcedda06a6ccc2104803ccedf2c04517b10776c5d4ecc17480b6ca36",
+          "sha1": "96358b6b64467860a6842033d7d0653b4165fbb7",
+          "md5": "0f1b2096cf22676b976e781039518917"
+        }
+      ]
+    }
+  ]
+}
